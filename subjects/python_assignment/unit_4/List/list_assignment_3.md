@@ -1,3 +1,4 @@
+```text
 Q1. First and Last Item
 
 n = int(input())
@@ -118,8 +119,8 @@ rows, columns = map(int, input().split())
 matrix = []
 
 for i in range(rows):
-    numbers = list(map(int, input().split()))
-    matrix.append(numbers)
+    row = list(map(int, input().split()))
+    matrix.append(row)
 
 print(matrix[1][0])
 
@@ -131,13 +132,15 @@ rows, columns = map(int, input().split())
 matrix = []
 
 for i in range(rows):
-    numbers = list(map(int, input().split()))
-    matrix.append(numbers)
+    row = list(map(int, input().split()))
+    matrix.append(row)
 
 for i in range(rows):
     total = 0
+
     for j in range(columns):
         total = total + matrix[i][j]
+
     print(total)
 
 
@@ -150,21 +153,25 @@ second = []
 result = []
 
 for i in range(rows):
-    numbers = list(map(int, input().split()))
-    first.append(numbers)
+    row = list(map(int, input().split()))
+    first.append(row)
 
 for i in range(rows):
-    numbers = list(map(int, input().split()))
-    second.append(numbers)
+    row = list(map(int, input().split()))
+    second.append(row)
 
 for i in range(rows):
     row = []
+
     for j in range(columns):
         total = first[i][j] + second[i][j]
         row.append(total)
+
     result.append(row)
 
 for i in range(rows):
     for j in range(columns):
         print(result[i][j], end=" ")
+
     print()
+```
